@@ -22,7 +22,7 @@
     "service-principals",
     "security-monitoring"
   ],
-  "packageManager": "pnpm@12.22.0",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "build": "tsc",
     "start": "node dist/run.js",
@@ -48,15 +48,15 @@
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
     "pino": "^10.4.0",
-    "resend": "^6.38.1",
+    "resend": "^6.39.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
     "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.0",
+    "@vitest/coverage-v8": "^5.1.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }
